@@ -4,9 +4,9 @@
   "demoted": 0,
   "rejected": 245,
   "reject_reasons": {
-    "quality_score_below_threshold": 109,
-    "not_actionable_or_not_relevant": 108,
-    "hard_reject_url": 12,
+    "quality_score_below_threshold": 110,
+    "not_actionable_or_not_relevant": 106,
+    "hard_reject_url": 13,
     "hard_reject_term": 7,
     "product_or_marketing_page": 6,
     "generic_listing_page": 3
@@ -151,7 +151,8 @@
       "rejected": 7,
       "source_id": "tencent_cloud_developer",
       "reject_reasons": {
-        "not_actionable_or_not_relevant": 7
+        "not_actionable_or_not_relevant": 6,
+        "quality_score_below_threshold": 1
       }
     },
     {
@@ -231,6 +232,19 @@
       }
     },
     {
+      "source_name": "Codabench Competitions",
+      "source_pack": "competition_pack",
+      "candidates": 5,
+      "accepted": 0,
+      "demoted": 0,
+      "rejected": 5,
+      "source_id": "codabench_competitions",
+      "reject_reasons": {
+        "not_actionable_or_not_relevant": 4,
+        "quality_score_below_threshold": 1
+      }
+    },
+    {
       "source_name": "Codeforces Contests",
       "source_pack": "competition_pack",
       "candidates": 5,
@@ -296,18 +310,6 @@
       }
     },
     {
-      "source_name": "Hugging Face Competitions; Papers with Code",
-      "source_pack": "competition_pack",
-      "candidates": 5,
-      "accepted": 0,
-      "demoted": 0,
-      "rejected": 5,
-      "source_id": "huggingface_competitions",
-      "reject_reasons": {
-        "not_actionable_or_not_relevant": 5
-      }
-    },
-    {
       "source_name": "IJCAI",
       "source_pack": "research_pack",
       "candidates": 5,
@@ -356,7 +358,8 @@
       "rejected": 5,
       "source_id": "neurips",
       "reject_reasons": {
-        "quality_score_below_threshold": 5
+        "quality_score_below_threshold": 4,
+        "hard_reject_url": 1
       }
     },
     {
@@ -446,18 +449,6 @@
       }
     },
     {
-      "source_name": "Codabench Competitions",
-      "source_pack": "competition_pack",
-      "candidates": 4,
-      "accepted": 0,
-      "demoted": 0,
-      "rejected": 4,
-      "source_id": "codabench_competitions",
-      "reject_reasons": {
-        "not_actionable_or_not_relevant": 4
-      }
-    },
-    {
       "source_name": "中国研究生创新实践系列大赛",
       "source_pack": "competition_pack",
       "candidates": 4,
@@ -467,6 +458,18 @@
       "source_id": "graduate_innovation_competition",
       "reject_reasons": {
         "quality_score_below_threshold": 4
+      }
+    },
+    {
+      "source_name": "Hugging Face Competitions; Papers with Code",
+      "source_pack": "competition_pack",
+      "candidates": 4,
+      "accepted": 0,
+      "demoted": 0,
+      "rejected": 4,
+      "source_id": "huggingface_competitions",
+      "reject_reasons": {
+        "not_actionable_or_not_relevant": 4
       }
     },
     {
@@ -580,7 +583,7 @@
       }
     },
     {
-      "source_name": "ICLR; CVPR",
+      "source_name": "ICLR",
       "source_pack": "research_pack",
       "candidates": 2,
       "accepted": 0,
@@ -588,8 +591,8 @@
       "rejected": 2,
       "source_id": "iclr",
       "reject_reasons": {
-        "quality_score_below_threshold": 1,
-        "hard_reject_url": 1
+        "hard_reject_url": 1,
+        "quality_score_below_threshold": 1
       }
     },
     {
@@ -701,6 +704,22 @@
       "quality_notes": "action:competition; action:competitions; competition_source; interest:AI; interest:智能体; interest:多模态; interest:数据竞赛; source_preferred"
     },
     {
+      "id": "cb82728c50a7f6cbb42576974766dba9",
+      "title": "OneScience . AI应用模型开发者 进行中 本次活动面向科学智能、自动驾驶、具身智能等领域，邀请科研人员、高校师生、企业开发者和技术团队参与，你带来领域知识，我们提供技术支持，携手做出高质量AI应用模型。 线上活动 类型 2026-12-06 15:59 报名截止 主办方 立即报名",
+      "url": "https://modelscope.cn/events/447/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
+      "source_id": "modelscope_events",
+      "source_name": "ModelScope 魔搭社区活动",
+      "source_pack": "competition_pack",
+      "category": "机器人 / 自动化 / 智能车",
+      "score": 80.4,
+      "quality_status": "accepted",
+      "quality_score": 52.0,
+      "actionability_score": 34.0,
+      "audience_fit_score": 4.0,
+      "reject_reason": "",
+      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI"
+    },
+    {
       "id": "6ffda39533713f9c2c446601db08350d",
       "title": "论文投稿",
       "url": "https://cac.org.cn/article/type/4-1.html",
@@ -749,36 +768,20 @@
       "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI; interest:多模态; demote:成果"
     },
     {
-      "id": "eef3f31c2de3a412b2f733854bbc6634",
-      "title": "“中国云谷·高校训练营” 3D互动 AI 游戏创作者专场 进行中 “中国云谷·高校训练营”第八期 由云谷中心、魔搭社区和杭州涌现互动科技有限公司联合主办，指导单位为杭州城西科创大走廊管理委员会、杭州紫金港科技城管理委员会。本期聚焦 AI 游戏创作与知识互动化的动手实践，邀请一批对 AI、游戏和互动内容感兴趣的同学，用一天时间从一句话或一个知识点出发，做出一款真正能玩、能分享、能上台演示的游戏。 开发者线下沙龙 类型 云谷中心 地点 2026-11-30 15:59 报名截止 主办方 立即报名",
-      "url": "https://modelscope.cn/events/440/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
+      "id": "fcb0e4f06d0c239c85b9d1102fab9d89",
+      "title": "帮你构建能干活的Agent | 无影沙龙活动报名开启！ 进行中 📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！ 开发者线下沙龙 类型 杭州 地点 2026-12-05 04:00 报名截止 主办方 立即报名",
+      "url": "https://modelscope.cn/events/446/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
       "source_id": "modelscope_events",
       "source_name": "ModelScope 魔搭社区活动",
       "source_pack": "competition_pack",
       "category": "企业开发者赛事",
-      "score": 83.62,
+      "score": 71.52,
       "quality_status": "accepted",
       "quality_score": 48.0,
       "actionability_score": 34.0,
       "audience_fit_score": 4.0,
       "reject_reason": "",
-      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI; demote:沙龙"
-    },
-    {
-      "id": "3a95cd5e0b36bad660ae6fd43e148399",
-      "title": "KCD Hangzhou 2026 参会指南 进行中 KCD（Kubernetes Community Days）是 CNCF 旗下的云原生社区技术活动，由全球开发者社区自发组织，聚焦 Kubernetes 及云原生生态的实践与交流。 KCD Hangzhou 2026 将于 11 月 28 日 在杭州云谷之芯举办，上午主论坛邀请一线技术专家做主题分享，下午开设三个平行分论坛，覆盖 Agent 基础设施、大模型推理服务、AI 可观测性等方向，议题来自阿里巴巴、蚂蚁集团、字节跳动、华为、DaoCloud、快手、小红书等企业。 杭州本地面向云原生开发者的年度社区聚会，欢迎到场交流。 开发者线下沙龙 类型 杭州 地点 2026-11-27 16:00 报名截止 主办方 进行中、报名已截止",
-      "url": "https://modelscope.cn/events/441/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
-      "source_id": "modelscope_events",
-      "source_name": "ModelScope 魔搭社区活动",
-      "source_pack": "competition_pack",
-      "category": "企业开发者赛事",
-      "score": 77.37,
-      "quality_status": "accepted",
-      "quality_score": 48.0,
-      "actionability_score": 34.0,
-      "audience_fit_score": 4.0,
-      "reject_reason": "",
-      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI; demote:沙龙"
+      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; strong_action:报名开启; deadline_detected; interest:AI; demote:沙龙"
     },
     {
       "id": "5839d4b6e7e4254aae8be988d82db853",
