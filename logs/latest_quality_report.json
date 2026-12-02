@@ -4,8 +4,8 @@
   "demoted": 0,
   "rejected": 245,
   "reject_reasons": {
-    "quality_score_below_threshold": 110,
-    "not_actionable_or_not_relevant": 106,
+    "quality_score_below_threshold": 109,
+    "not_actionable_or_not_relevant": 107,
     "hard_reject_url": 13,
     "hard_reject_term": 7,
     "product_or_marketing_page": 6,
@@ -151,8 +151,7 @@
       "rejected": 7,
       "source_id": "tencent_cloud_developer",
       "reject_reasons": {
-        "not_actionable_or_not_relevant": 6,
-        "quality_score_below_threshold": 1
+        "not_actionable_or_not_relevant": 7
       }
     },
     {
@@ -711,7 +710,7 @@
       "source_name": "ModelScope 魔搭社区活动",
       "source_pack": "competition_pack",
       "category": "机器人 / 自动化 / 智能车",
-      "score": 80.4,
+      "score": 82.4,
       "quality_status": "accepted",
       "quality_score": 52.0,
       "actionability_score": 34.0,
@@ -759,7 +758,7 @@
       "source_name": "ModelScope 魔搭社区活动",
       "source_pack": "competition_pack",
       "category": "企业开发者赛事",
-      "score": 91.6,
+      "score": 93.6,
       "quality_status": "accepted",
       "quality_score": 48.0,
       "actionability_score": 34.0,
@@ -775,7 +774,7 @@
       "source_name": "ModelScope 魔搭社区活动",
       "source_pack": "competition_pack",
       "category": "企业开发者赛事",
-      "score": 71.52,
+      "score": 73.52,
       "quality_status": "accepted",
       "quality_score": 48.0,
       "actionability_score": 34.0,
