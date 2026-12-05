@@ -1,17 +1,17 @@
 {
-  "total_items": 262,
-  "accepted": 17,
+  "total_items": 255,
+  "accepted": 18,
   "demoted": 0,
-  "rejected": 245,
+  "rejected": 237,
   "reject_reasons": {
-    "quality_score_below_threshold": 109,
     "not_actionable_or_not_relevant": 107,
+    "quality_score_below_threshold": 104,
     "hard_reject_url": 13,
-    "hard_reject_term": 7,
     "product_or_marketing_page": 6,
+    "hard_reject_term": 4,
     "generic_listing_page": 3
   },
-  "failed_sources": 23,
+  "failed_sources": 25,
   "source_quality": [
     {
       "source_name": "阿里云开发者",
@@ -65,6 +65,18 @@
       }
     },
     {
+      "source_name": "南京大学电子科学与工程学院",
+      "source_pack": "nju_pack",
+      "candidates": 8,
+      "accepted": 0,
+      "demoted": 0,
+      "rejected": 8,
+      "source_id": "nju_ese",
+      "reject_reasons": {
+        "quality_score_below_threshold": 8
+      }
+    },
+    {
       "source_name": "南京大学软件学院",
       "source_pack": "nju_pack",
       "candidates": 8,
@@ -103,18 +115,6 @@
         "not_actionable_or_not_relevant": 6,
         "quality_score_below_threshold": 1,
         "product_or_marketing_page": 1
-      }
-    },
-    {
-      "source_name": "南京大学电子科学与工程学院",
-      "source_pack": "nju_pack",
-      "candidates": 7,
-      "accepted": 0,
-      "demoted": 0,
-      "rejected": 7,
-      "source_id": "nju_ese",
-      "reject_reasons": {
-        "quality_score_below_threshold": 7
       }
     },
     {
@@ -362,18 +362,6 @@
       }
     },
     {
-      "source_name": "南京大学计算机学院; 南京大学电子科学与工程学院; 南京大学现代工程与应用科学学院",
-      "source_pack": "nju_pack",
-      "candidates": 5,
-      "accepted": 0,
-      "demoted": 0,
-      "rejected": 5,
-      "source_id": "nju_cs",
-      "reject_reasons": {
-        "quality_score_below_threshold": 5
-      }
-    },
-    {
       "source_name": "南京大学现代工程与应用科学学院",
       "source_pack": "nju_pack",
       "candidates": 5,
@@ -521,18 +509,6 @@
       }
     },
     {
-      "source_name": "中国人工智能学会 CAAI",
-      "source_pack": "research_pack",
-      "candidates": 3,
-      "accepted": 0,
-      "demoted": 0,
-      "rejected": 3,
-      "source_id": "caai",
-      "reject_reasons": {
-        "hard_reject_term": 3
-      }
-    },
-    {
       "source_name": "中国自动化大会",
       "source_pack": "research_pack",
       "candidates": 4,
@@ -569,19 +545,6 @@
       }
     },
     {
-      "source_name": "ModelScope 魔搭社区活动",
-      "source_pack": "competition_pack",
-      "candidates": 8,
-      "accepted": 5,
-      "demoted": 0,
-      "rejected": 3,
-      "source_id": "modelscope_events",
-      "reject_reasons": {
-        "not_actionable_or_not_relevant": 2,
-        "quality_score_below_threshold": 1
-      }
-    },
-    {
       "source_name": "ICLR",
       "source_pack": "research_pack",
       "candidates": 2,
@@ -592,6 +555,18 @@
       "reject_reasons": {
         "hard_reject_url": 1,
         "quality_score_below_threshold": 1
+      }
+    },
+    {
+      "source_name": "ModelScope 魔搭社区活动",
+      "source_pack": "competition_pack",
+      "candidates": 8,
+      "accepted": 6,
+      "demoted": 0,
+      "rejected": 2,
+      "source_id": "modelscope_events",
+      "reject_reasons": {
+        "not_actionable_or_not_relevant": 2
       }
     },
     {
@@ -767,8 +742,24 @@
       "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI; interest:多模态; demote:成果"
     },
     {
+      "id": "3734a68988d0c6eab252d188a27f5a51",
+      "title": "云深处科技 山猫S10开源系统 open question悬赏！单个问题1-2万 进行中 云深处科技（DEEP Robotics）围绕山猫 S10 开源系统，正式启动社区开源悬赏计划，涵盖运动控制、软件与建图等方向，邀请全球开发者参与优化。本次率先上线首批三项悬赏，总奖金 45,000 元，聚焦真实场景中待解决的问题；后续还将围绕更多工程课题持续发布新任务。成果采纳后，相关代码将全部开源，回馈机器人开发者生态。 线上活动 类型 2027-12-30 16:00 报名截止 主办方 立即报名",
+      "url": "https://modelscope.cn/events/452/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
+      "source_id": "modelscope_events",
+      "source_name": "ModelScope 魔搭社区活动",
+      "source_pack": "competition_pack",
+      "category": "机器人 / 自动化 / 智能车",
+      "score": 92.1,
+      "quality_status": "accepted",
+      "quality_score": 48.0,
+      "actionability_score": 34.0,
+      "audience_fit_score": 8.0,
+      "reject_reason": "",
+      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI; interest:机器人; demote:成果"
+    },
+    {
       "id": "fcb0e4f06d0c239c85b9d1102fab9d89",
-      "title": "帮你构建能干活的Agent | 无影沙龙活动报名开启！ 进行中 📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！ 开发者线下沙龙 类型 杭州 地点 2026-12-05 04:00 报名截止 主办方 立即报名",
+      "title": "帮你构建能干活的Agent | 无影沙龙活动报名开启！ 进行中 📢 如何让Agent从「会思考」走向「能干活」？ 这次无影线下交流活动，既聊技术，也有动手实践！ 开发者线下沙龙 类型 杭州 地点 2026-12-05 04:00 报名截止 主办方 进行中、报名已截止",
       "url": "https://modelscope.cn/events/446/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
       "source_id": "modelscope_events",
       "source_name": "ModelScope 魔搭社区活动",
