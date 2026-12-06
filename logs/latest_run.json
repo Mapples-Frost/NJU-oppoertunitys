@@ -1,13 +1,13 @@
 {
-  "id": "20261205063627",
-  "started_at": "2026-12-05T06:36:27+00:00",
-  "finished_at": "2026-12-05T06:39:31+00:00",
+  "id": "20261206062303",
+  "started_at": "2026-12-06T06:23:03+00:00",
+  "finished_at": "2026-12-06T06:26:02+00:00",
   "status": "success",
   "total_sources": 82,
-  "successful_sources": 57,
-  "failed_sources": 25,
-  "total_items": 316,
-  "new_items": 3,
+  "successful_sources": 59,
+  "failed_sources": 23,
+  "total_items": 329,
+  "new_items": 1,
   "emailed_items": 15,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -18,13 +18,6 @@
       "source_pack": "nju_pack",
       "domain": "nju",
       "error": "HTTPSConnectionPool(host='cxcy.nju.edu.cn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='cxcy.nju.edu.cn', port=443): Failed to resolve 'cxcy.nju.edu.cn' ([Errno -2] Name or service not known)\"))"
-    },
-    {
-      "source_id": "nju_cs",
-      "source_name": "南京大学计算机学院",
-      "source_pack": "nju_pack",
-      "domain": "nju",
-      "error": "HTTPSConnectionPool(host='cs.nju.edu.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='cs.nju.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "source_id": "nju_jobs",
@@ -80,14 +73,14 @@
       "source_name": "启智社区 OpenI",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "HTTPSConnectionPool(host='openi.pcl.ac.cn', port=443): Max retries exceeded with url: /competitions (Caused by ConnectTimeoutError(<HTTPSConnection(host='openi.pcl.ac.cn', port=443) at 0x70067148bb50>, 'Connection to openi.pcl.ac.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='openi.pcl.ac.cn', port=443): Max retries exceeded with url: /competitions (Caused by ConnectTimeoutError(<HTTPSConnection(host='openi.pcl.ac.cn', port=443) at 0x76f77547e590>, 'Connection to openi.pcl.ac.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "caa",
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x700671491290>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x76f77547fc90>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -108,7 +101,7 @@
       "source_name": "中国图象图形学学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "error": "403 Client Error: Forbidden for url: https://www.csig.org.cn/"
     },
     {
       "source_id": "ccf_c4",
@@ -144,13 +137,6 @@
       "source_pack": "competition_pack",
       "domain": "competition",
       "error": "no list items matched"
-    },
-    {
-      "source_id": "caai",
-      "source_name": "中国人工智能学会 CAAI",
-      "source_pack": "research_pack",
-      "domain": "research",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "source_id": "acm_conferences",
@@ -198,9 +184,9 @@
     },
     "nju_pack": {
       "total": 10,
-      "successful": 7,
-      "failed": 3,
-      "items": 56,
+      "successful": 8,
+      "failed": 2,
+      "items": 64,
       "new_items": 0
     },
     "competition_pack": {
@@ -208,14 +194,14 @@
       "successful": 25,
       "failed": 13,
       "items": 149,
-      "new_items": 2
+      "new_items": 1
     },
     "research_pack": {
       "total": 30,
-      "successful": 21,
-      "failed": 9,
-      "items": 111,
-      "new_items": 1
+      "successful": 22,
+      "failed": 8,
+      "items": 116,
+      "new_items": 0
     }
   }
 }
