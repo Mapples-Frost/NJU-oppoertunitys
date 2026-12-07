@@ -1,13 +1,13 @@
 {
-  "id": "20261206062303",
-  "started_at": "2026-12-06T06:23:03+00:00",
-  "finished_at": "2026-12-06T06:26:02+00:00",
+  "id": "20261207065158",
+  "started_at": "2026-12-07T06:51:58+00:00",
+  "finished_at": "2026-12-07T06:53:41+00:00",
   "status": "success",
   "total_sources": 82,
   "successful_sources": 59,
   "failed_sources": 23,
   "total_items": 329,
-  "new_items": 1,
+  "new_items": 3,
   "emailed_items": 15,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -73,14 +73,14 @@
       "source_name": "启智社区 OpenI",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "HTTPSConnectionPool(host='openi.pcl.ac.cn', port=443): Max retries exceeded with url: /competitions (Caused by ConnectTimeoutError(<HTTPSConnection(host='openi.pcl.ac.cn', port=443) at 0x76f77547e590>, 'Connection to openi.pcl.ac.cn timed out. (connect timeout=10)'))"
+      "error": "404 Client Error: Not Found for url: https://openi.pcl.ac.cn/competitions"
     },
     {
       "source_id": "caa",
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x76f77547fc90>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7ff59dc5b710>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -194,14 +194,14 @@
       "successful": 25,
       "failed": 13,
       "items": 149,
-      "new_items": 1
+      "new_items": 2
     },
     "research_pack": {
       "total": 30,
       "successful": 22,
       "failed": 8,
       "items": 116,
-      "new_items": 0
+      "new_items": 1
     }
   }
 }
