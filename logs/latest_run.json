@@ -1,13 +1,13 @@
 {
-  "id": "20261208101223",
-  "started_at": "2026-12-08T10:12:23+00:00",
-  "finished_at": "2026-12-08T10:14:10+00:00",
+  "id": "20261209101310",
+  "started_at": "2026-12-09T10:13:10+00:00",
+  "finished_at": "2026-12-09T10:15:05+00:00",
   "status": "success",
   "total_sources": 82,
   "successful_sources": 59,
   "failed_sources": 23,
   "total_items": 329,
-  "new_items": 3,
+  "new_items": 4,
   "emailed_items": 15,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -73,14 +73,14 @@
       "source_name": "启智社区 OpenI",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "404 Client Error: Not Found for url: https://openi.pcl.ac.cn/competitions"
+      "error": "HTTPSConnectionPool(host='openi.pcl.ac.cn', port=443): Read timed out. (read timeout=10)"
     },
     {
       "source_id": "caa",
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x71db2b0decd0>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7746bddba690>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -201,7 +201,7 @@
       "successful": 22,
       "failed": 8,
       "items": 116,
-      "new_items": 1
+      "new_items": 2
     }
   }
 }
