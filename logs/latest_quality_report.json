@@ -670,22 +670,6 @@
       "quality_notes": "action:call for papers; action:cfp; strong_action:call for papers; strong_action:cfp; research_cfp; interest:CFP; source_preferred"
     },
     {
-      "id": "c52aa5b1513bfa2053007fb1f86539e9",
-      "title": "2026 高德空间智能开发者大赛正式开启！ 进行中 今年高德空间智能开发者大赛迎来全新挑战，以「探图者计划」为赛事主题，开启面向高德千舆空间智能开放平台的特别挑战赛季，邀请开发者用 AI探索真实世界，将空间智能融入更多创新应用。 应用开发赛 类型 0 奖励 2026-12-27 15:59 报名截止 主办方 立即报名",
-      "url": "https://modelscope.cn/events/443/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D",
-      "source_id": "modelscope_events",
-      "source_name": "ModelScope 魔搭社区活动",
-      "source_pack": "competition_pack",
-      "category": "AI / 算法竞赛",
-      "score": 86.5,
-      "quality_status": "accepted",
-      "quality_score": 58.0,
-      "actionability_score": 40.0,
-      "audience_fit_score": 4.0,
-      "reject_reason": "",
-      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; competition_source; interest:AI"
-    },
-    {
       "id": "af56c8ddbb3636156a95584266a39c5f",
       "title": "魔搭开发者大会动手 Workshop 进行中 不只听分享，来现场动手！7 个 Workshop 看点：给启元机器人开发 Skill、魔搭社区开源 AI 能力测试、上手 RTX Spark 本地算力、用 Qoder 做一台口袋互动机、探访 AI4Climate Top 60 项目、实战 QwenPaw Agent 架构与扩展、从零构建科学基座模型与 AI Scientist。参与动手互动，还有机会赢取丰厚的社区周边！12 月 12 日，上海西岸艺术中心 N 馆见。 开发者线下沙龙 类型 上海徐汇区｜西岸艺术中心 N 馆 地点 2026-12-12 10:00 报名截止 主办方 立即报名",
       "url": "https://modelscope.cn/events/453/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
@@ -716,6 +700,22 @@
       "audience_fit_score": 16.0,
       "reject_reason": "",
       "quality_notes": "action:competition; action:competitions; competition_source; interest:AI; interest:智能体; interest:多模态; interest:数据竞赛; source_preferred"
+    },
+    {
+      "id": "abad7e77328947e9f16d6240c3bf74d1",
+      "title": "魔搭 AI 公开赛2027 进行中 魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。 参赛要求：1–3 人组队。如需组队，请先报名后前往赛事页组队。 不止于使用。来魔搭 AI 公开赛，去贡献，去引领。 黑客松 类型 0 奖励 2027-01-10 10:00 报名截止 主办方 立即报名",
+      "url": "https://modelscope.cn/events/455/%E8%B5%9B%E4%BA%8B%E8%AF%A6%E6%83%85",
+      "source_id": "modelscope_events",
+      "source_name": "ModelScope 魔搭社区活动",
+      "source_pack": "competition_pack",
+      "category": "大创 / 科研训练 / 项目招募",
+      "score": 78.45,
+      "quality_status": "accepted",
+      "quality_score": 55.0,
+      "actionability_score": 38.0,
+      "audience_fit_score": 4.0,
+      "reject_reason": "",
+      "quality_notes": "action:报名; action:参赛; action:截止; strong_action:报名; strong_action:参赛; strong_action:截止; deadline_detected; interest:AI"
     },
     {
       "id": "44315868ee9c69d0b5cbc0e92fefde86",
@@ -798,14 +798,14 @@
       "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI; interest:机器人; demote:成果"
     },
     {
-      "id": "5839d4b6e7e4254aae8be988d82db853",
-      "title": "光合组织2026人工智能创新大会(HAIC2026) 进行中 光合组织2026人工智能创新大会(HAIC2026) 开发者线下沙龙 类型 北京 地点 2026-12-14 16:00 报名截止 主办方 立即报名",
-      "url": "https://modelscope.cn/events/444/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
+      "id": "4edec676822f82ab4b85f2f44547d391",
+      "title": "12月19日，来云谷和AI碰个头！2026云谷·AI源点嘉年华即将开启 进行中 1场主旨论坛、7大生态论坛、80+生态展位，场景对接、灵感体验与AI音乐夜。从日到夜，在云谷遇见技术、生态，也遇见同路人。 开发者线下沙龙 类型 杭州 地点 2026-12-19 01:00 报名截止 主办方 立即报名",
+      "url": "https://modelscope.cn/events/456/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
       "source_id": "modelscope_events",
       "source_name": "ModelScope 魔搭社区活动",
       "source_pack": "competition_pack",
       "category": "企业开发者赛事",
-      "score": 71.62,
+      "score": 71.57,
       "quality_status": "accepted",
       "quality_score": 48.0,
       "actionability_score": 34.0,
