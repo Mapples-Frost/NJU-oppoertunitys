@@ -1,13 +1,13 @@
 {
-  "id": "20261211140358",
-  "started_at": "2026-12-11T14:03:58+00:00",
-  "finished_at": "2026-12-11T14:05:56+00:00",
+  "id": "20261212140000",
+  "started_at": "2026-12-12T14:00:00+00:00",
+  "finished_at": "2026-12-12T14:02:07+00:00",
   "status": "success",
   "total_sources": 82,
   "successful_sources": 59,
   "failed_sources": 23,
   "total_items": 329,
-  "new_items": 4,
+  "new_items": 1,
   "emailed_items": 15,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -80,7 +80,7 @@
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7d17cdcaad90>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x785942296e50>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -194,7 +194,7 @@
       "successful": 25,
       "failed": 13,
       "items": 149,
-      "new_items": 3
+      "new_items": 0
     },
     "research_pack": {
       "total": 30,
