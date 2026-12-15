@@ -1,17 +1,17 @@
 {
   "total_items": 261,
-  "accepted": 18,
+  "accepted": 19,
   "demoted": 0,
-  "rejected": 243,
+  "rejected": 242,
   "reject_reasons": {
-    "quality_score_below_threshold": 108,
+    "quality_score_below_threshold": 107,
     "not_actionable_or_not_relevant": 106,
     "hard_reject_url": 13,
     "hard_reject_term": 7,
     "product_or_marketing_page": 6,
     "generic_listing_page": 3
   },
-  "failed_sources": 24,
+  "failed_sources": 23,
   "source_quality": [
     {
       "source_name": "阿里云开发者",
@@ -484,18 +484,6 @@
       }
     },
     {
-      "source_name": "OpenReview",
-      "source_pack": "research_pack",
-      "candidates": 5,
-      "accepted": 1,
-      "demoted": 0,
-      "rejected": 4,
-      "source_id": "openreview",
-      "reject_reasons": {
-        "quality_score_below_threshold": 4
-      }
-    },
-    {
       "source_name": "RoboMaster",
       "source_pack": "competition_pack",
       "candidates": 4,
@@ -569,6 +557,18 @@
       }
     },
     {
+      "source_name": "OpenReview",
+      "source_pack": "research_pack",
+      "candidates": 5,
+      "accepted": 2,
+      "demoted": 0,
+      "rejected": 3,
+      "source_id": "openreview",
+      "reject_reasons": {
+        "quality_score_below_threshold": 3
+      }
+    },
+    {
       "source_name": "ICLR",
       "source_pack": "research_pack",
       "candidates": 2,
@@ -630,7 +630,7 @@
       }
     },
     {
-      "source_name": "ICRA; IEEE Robotics and Automation Society",
+      "source_name": "ICRA; IROS; IEEE Robotics and Automation Society",
       "source_pack": "research_pack",
       "candidates": 1,
       "accepted": 0,
@@ -654,6 +654,22 @@
   ],
   "top_accepted": [
     {
+      "id": "44315868ee9c69d0b5cbc0e92fefde86",
+      "title": "魔搭社区 AI 开源上机能力测试 进行中 ✏️12.19 杭州站测试开启！在线测试提供华硕高性能 PC 和 Notebook GPU 实例，动手部署 Qwen 模型完成文本分类任务。 🎁 赢取魔搭魔搭冲锋衣、ROG 周边、记忆颈枕、万能支架等精美周边和 Notebook GPU 时长！ LLM算法竞赛 类型 魔搭冲锋衣+华硕周边+Notebook GPU时长 奖励 2026-12-19 15:59 报名截止 主办方 立即报名",
+      "url": "https://modelscope.cn/events/454/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
+      "source_id": "modelscope_events",
+      "source_name": "ModelScope 魔搭社区活动",
+      "source_pack": "competition_pack",
+      "category": "AI / 算法竞赛",
+      "score": 99.18,
+      "quality_status": "accepted",
+      "quality_score": 61.0,
+      "actionability_score": 40.0,
+      "audience_fit_score": 8.0,
+      "reject_reason": "",
+      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; competition_source; interest:AI; interest:算法竞赛"
+    },
+    {
       "id": "160edce96b5785113e55743b45d8f87a",
       "title": "Call for papers",
       "url": "https://aclrollingreview.org/cfp",
@@ -668,22 +684,6 @@
       "audience_fit_score": 4.0,
       "reject_reason": "",
       "quality_notes": "action:call for papers; action:cfp; strong_action:call for papers; strong_action:cfp; research_cfp; interest:CFP; source_preferred"
-    },
-    {
-      "id": "af56c8ddbb3636156a95584266a39c5f",
-      "title": "魔搭开发者大会动手 Workshop 进行中 不只听分享，来现场动手！7 个 Workshop 看点：给启元机器人开发 Skill、魔搭社区开源 AI 能力测试、上手 RTX Spark 本地算力、用 Qoder 做一台口袋互动机、探访 AI4Climate Top 60 项目、实战 QwenPaw Agent 架构与扩展、从零构建科学基座模型与 AI Scientist。参与动手互动，还有机会赢取丰厚的社区周边！12 月 12 日，上海西岸艺术中心 N 馆见。 开发者线下沙龙 类型 上海徐汇区｜西岸艺术中心 N 馆 地点 2026-12-12 10:00 报名截止 主办方 进行中、报名已截止",
-      "url": "https://modelscope.cn/events/453/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
-      "source_id": "modelscope_events",
-      "source_name": "ModelScope 魔搭社区活动",
-      "source_pack": "competition_pack",
-      "category": "机器人 / 自动化 / 智能车",
-      "score": 92.77,
-      "quality_status": "accepted",
-      "quality_score": 56.0,
-      "actionability_score": 38.0,
-      "audience_fit_score": 8.0,
-      "reject_reason": "",
-      "quality_notes": "action:报名; action:截止; action:workshop; strong_action:报名; strong_action:截止; deadline_detected; interest:AI; interest:机器人; demote:沙龙"
     },
     {
       "id": "6606dd8bb6e50c0050b56047132d3d32",
@@ -735,7 +735,7 @@
     },
     {
       "id": "69562234ff1d9dc65cd33ce4a616d9cf",
-      "title": "Build on SGLang 线上黑客松 进行中 Build on SGLang 线上黑客松 黑客松 类型 现金+显卡+AMD开发者云积分+魔搭魔粒 奖励 + 616 已有619人参与 2027-01-04 16:00 报名截止 主办方 立即报名",
+      "title": "Build on SGLang 线上黑客松 进行中 Build on SGLang 线上黑客松 黑客松 类型 现金+显卡+AMD开发者云积分+魔搭魔粒 奖励 + 787 已有790人参与 2027-01-04 16:00 报名截止 主办方 立即报名",
       "url": "https://modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B",
       "source_id": "modelscope_events",
       "source_name": "ModelScope 魔搭社区活动",
@@ -766,36 +766,20 @@
       "quality_notes": "action:competition; action:competitions; competition_source; interest:AI; interest:多模态; interest:数据竞赛; source_preferred"
     },
     {
-      "id": "3734a68988d0c6eab252d188a27f5a51",
-      "title": "云深处科技 山猫S10开源系统 open question悬赏！单个问题1-2万 进行中 云深处科技（DEEP Robotics）围绕山猫 S10 开源系统，正式启动社区开源悬赏计划，涵盖运动控制、软件与建图等方向，邀请全球开发者参与优化。本次率先上线首批三项悬赏，总奖金 45,000 元，聚焦真实场景中待解决的问题；后续还将围绕更多工程课题持续发布新任务。成果采纳后，相关代码将全部开源，回馈机器人开发者生态。 线上活动 类型 2027-12-30 16:00 报名截止 主办方 立即报名",
-      "url": "https://modelscope.cn/events/452/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
-      "source_id": "modelscope_events",
-      "source_name": "ModelScope 魔搭社区活动",
-      "source_pack": "competition_pack",
-      "category": "机器人 / 自动化 / 智能车",
-      "score": 92.1,
-      "quality_status": "accepted",
-      "quality_score": 48.0,
-      "actionability_score": 34.0,
-      "audience_fit_score": 8.0,
-      "reject_reason": "",
-      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI; interest:机器人; demote:成果"
-    },
-    {
-      "id": "b65702f4cf61f7483da7280fc7edaef3",
-      "title": "2026魔搭开发者大会 进行中 2026 魔搭开发者大会将于 12 月 12 日在上海西岸N馆举行，来自全球领先 AI 研发团队、科技企业与开源社区的技术领袖及先锋开发者将齐聚一堂，围绕前沿大模型、AI Agent、多模态技术与产业实践，分享最新技术成果与实战经验，共赴一场全球 AI 开源盛会。 开发者线下沙龙 类型 + 5.9k 已有5.9k人参与 2026-12-12 10:00 报名截止 主办方 进行中、报名已截止",
-      "url": "https://modelscope.cn/events/437/%E7%AE%80%E4%BB%8B",
+      "id": "cbec98125c502825e0c90f09b8f249b7",
+      "title": "报名开启｜“开源共享，智见未来”主题论坛：顶尖产学研阵容齐聚香港，共话 AI 开源新未来 进行中 报名开启｜“开源共享，智见未来”主题论坛：顶尖产学研阵容齐聚香港，共话 AI 开源新未来 开发者线下沙龙 类型 香港 地点 2026-12-21 16:00 报名截止 主办方 立即报名",
+      "url": "https://modelscope.cn/events/459/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
       "source_id": "modelscope_events",
       "source_name": "ModelScope 魔搭社区活动",
       "source_pack": "competition_pack",
       "category": "企业开发者赛事",
-      "score": 89.6,
+      "score": 81.37,
       "quality_status": "accepted",
       "quality_score": 48.0,
       "actionability_score": 34.0,
-      "audience_fit_score": 8.0,
+      "audience_fit_score": 4.0,
       "reject_reason": "",
-      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI; interest:多模态; demote:成果"
+      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; strong_action:报名开启; deadline_detected; interest:AI; demote:沙龙"
     },
     {
       "id": "4edec676822f82ab4b85f2f44547d391",
@@ -805,7 +789,23 @@
       "source_name": "ModelScope 魔搭社区活动",
       "source_pack": "competition_pack",
       "category": "企业开发者赛事",
-      "score": 73.57,
+      "score": 75.57,
+      "quality_status": "accepted",
+      "quality_score": 48.0,
+      "actionability_score": 34.0,
+      "audience_fit_score": 4.0,
+      "reject_reason": "",
+      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI; demote:沙龙"
+    },
+    {
+      "id": "f805aca7e7739ce8acf1d2e56f1f2de6",
+      "title": "企业 AI 开发者日 进行中 把AI工作流从PPT里搬出来！赞奇科技在企业AI开放日邀你来现场“逛吃”，更有机会获得显卡大奖！ 开发者线下沙龙 类型 上海 地点 2026-12-23 15:59 报名截止 主办方 立即报名",
+      "url": "https://modelscope.cn/events/458/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
+      "source_id": "modelscope_events",
+      "source_name": "ModelScope 魔搭社区活动",
+      "source_pack": "competition_pack",
+      "category": "企业开发者赛事",
+      "score": 75.32,
       "quality_status": "accepted",
       "quality_score": 48.0,
       "actionability_score": 34.0,
@@ -910,9 +910,25 @@
       "quality_notes": "action:competition; action:competitions; competition_source; interest:AI; interest:数据竞赛; source_preferred"
     },
     {
-      "id": "2fc6eef8922dfddec6bb55086fc3e773",
-      "title": "Statement Regarding ICLR 2027 Submission Exposure to Program Committee Members",
-      "url": "https://openreview.net/forum/user|statement_regarding_iclr_2027_submission_exposure_to_program_committee_members",
+      "id": "22d27ed1b6fdc8086bbea3ff13b15dea",
+      "title": "OpenReview Moves to Per-Submission Funding to Sustain and Strengthen Peer Review",
+      "url": "https://openreview.net/forum/user|openreview_moves_to_persubmission_funding_to_sustain_and_strengthen_peer_review",
+      "source_id": "openreview",
+      "source_name": "OpenReview",
+      "source_pack": "research_pack",
+      "category": "学术投稿 / CFP",
+      "score": 55.55,
+      "quality_status": "accepted",
+      "quality_score": 47.0,
+      "actionability_score": 12.0,
+      "audience_fit_score": 16.0,
+      "reject_reason": "",
+      "quality_notes": "action:submission; strong_action:submission; interest:AI; interest:CFP; preferred_category; source_preferred"
+    },
+    {
+      "id": "f29cb3e47ccfb87a0fd7723d89c483ad",
+      "title": "Submission Fee FAQ",
+      "url": "https://openreview.net/forum/user|submission_fee_faq",
       "source_id": "openreview",
       "source_name": "OpenReview",
       "source_pack": "research_pack",

@@ -1,13 +1,13 @@
 {
-  "id": "20261214125942",
-  "started_at": "2026-12-14T12:59:42+00:00",
-  "finished_at": "2026-12-14T13:01:38+00:00",
+  "id": "20261215184926",
+  "started_at": "2026-12-15T18:49:26+00:00",
+  "finished_at": "2026-12-15T18:52:28+00:00",
   "status": "success",
   "total_sources": 82,
-  "successful_sources": 58,
-  "failed_sources": 24,
-  "total_items": 324,
-  "new_items": 7,
+  "successful_sources": 59,
+  "failed_sources": 23,
+  "total_items": 329,
+  "new_items": 10,
   "emailed_items": 15,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -73,14 +73,14 @@
       "source_name": "启智社区 OpenI",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "404 Client Error: Not Found for url: https://openi.pcl.ac.cn/competitions"
+      "error": "HTTPSConnectionPool(host='openi.pcl.ac.cn', port=443): Max retries exceeded with url: /competitions (Caused by ConnectTimeoutError(<HTTPSConnection(host='openi.pcl.ac.cn', port=443) at 0x76923dc53f10>, 'Connection to openi.pcl.ac.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "caa",
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7689c5bda1d0>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x76923dc3eb50>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -153,13 +153,6 @@
       "error": "no list items matched"
     },
     {
-      "source_id": "iros",
-      "source_name": "IROS",
-      "source_pack": "research_pack",
-      "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.ieee-ras.org', port=443): Read timed out. (read timeout=5)"
-    },
-    {
       "source_id": "siggraph",
       "source_name": "SIGGRAPH",
       "source_pack": "research_pack",
@@ -194,21 +187,21 @@
       "successful": 8,
       "failed": 2,
       "items": 64,
-      "new_items": 1
+      "new_items": 0
     },
     "competition_pack": {
       "total": 38,
       "successful": 25,
       "failed": 13,
       "items": 149,
-      "new_items": 3
+      "new_items": 4
     },
     "research_pack": {
       "total": 30,
-      "successful": 21,
-      "failed": 9,
-      "items": 111,
-      "new_items": 3
+      "successful": 22,
+      "failed": 8,
+      "items": 116,
+      "new_items": 6
     }
   }
 }
