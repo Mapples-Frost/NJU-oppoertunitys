@@ -1,13 +1,13 @@
 {
-  "id": "20261215184926",
-  "started_at": "2026-12-15T18:49:26+00:00",
-  "finished_at": "2026-12-15T18:52:28+00:00",
+  "id": "20261216111744",
+  "started_at": "2026-12-16T11:17:44+00:00",
+  "finished_at": "2026-12-16T11:19:43+00:00",
   "status": "success",
   "total_sources": 82,
-  "successful_sources": 59,
-  "failed_sources": 23,
-  "total_items": 329,
-  "new_items": 10,
+  "successful_sources": 58,
+  "failed_sources": 24,
+  "total_items": 324,
+  "new_items": 6,
   "emailed_items": 15,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -73,14 +73,14 @@
       "source_name": "启智社区 OpenI",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "HTTPSConnectionPool(host='openi.pcl.ac.cn', port=443): Max retries exceeded with url: /competitions (Caused by ConnectTimeoutError(<HTTPSConnection(host='openi.pcl.ac.cn', port=443) at 0x76923dc53f10>, 'Connection to openi.pcl.ac.cn timed out. (connect timeout=10)'))"
+      "error": "404 Client Error: Not Found for url: https://openi.pcl.ac.cn/competitions"
     },
     {
       "source_id": "caa",
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x76923dc3eb50>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7b92db467c90>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -129,7 +129,7 @@
       "source_name": "EvalAI Challenges",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "no list items matched"
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://eval.ai/challenges"
     },
     {
       "source_id": "icpc_global",
@@ -137,6 +137,13 @@
       "source_pack": "competition_pack",
       "domain": "competition",
       "error": "no list items matched"
+    },
+    {
+      "source_id": "devpost_hackathons",
+      "source_name": "Devpost Hackathons",
+      "source_pack": "competition_pack",
+      "domain": "competition",
+      "error": "403 Client Error: Forbidden for url: https://devpost.com/hackathons"
     },
     {
       "source_id": "acm_conferences",
@@ -191,17 +198,17 @@
     },
     "competition_pack": {
       "total": 38,
-      "successful": 25,
-      "failed": 13,
-      "items": 149,
-      "new_items": 4
+      "successful": 24,
+      "failed": 14,
+      "items": 144,
+      "new_items": 1
     },
     "research_pack": {
       "total": 30,
       "successful": 22,
       "failed": 8,
       "items": 116,
-      "new_items": 6
+      "new_items": 5
     }
   }
 }
