@@ -721,20 +721,20 @@
       "quality_notes": "action:投稿; strong_action:投稿; research_cfp; interest:机器人; interest:自动化; source_preferred"
     },
     {
-      "id": "69562234ff1d9dc65cd33ce4a616d9cf",
-      "title": "Build on SGLang 线上黑客松 进行中 Build on SGLang 线上黑客松 黑客松 类型 现金+显卡+AMD开发者云积分+魔搭魔粒 奖励 + 929 已有932人参与 2027-01-04 16:00 报名截止 主办方 立即报名",
-      "url": "https://modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B",
+      "id": "35e838a064fe5f3a84bdf2fb544334fb",
+      "title": "HappyWan 「万千好戏点映礼」影评人招募！ 进行中 HappyWan 「万千好戏点映礼」影评人招募！ 开发者线下沙龙 类型 杭州 地点 2026-12-23 10:00 报名截止 主办方 立即报名",
+      "url": "https://modelscope.cn/events/462/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D",
       "source_id": "modelscope_events",
       "source_name": "ModelScope 魔搭社区活动",
       "source_pack": "competition_pack",
       "category": "企业开发者赛事",
-      "score": 69.1,
+      "score": 69.35,
       "quality_status": "accepted",
       "quality_score": 52.0,
-      "actionability_score": 34.0,
+      "actionability_score": 38.0,
       "audience_fit_score": 4.0,
       "reject_reason": "",
-      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI"
+      "quality_notes": "action:报名; action:招募; action:截止; strong_action:报名; strong_action:招募; strong_action:截止; deadline_detected; interest:AI; demote:沙龙"
     },
     {
       "id": "b6f69c22fed9c791cbd58a843f30d345",
@@ -760,7 +760,7 @@
       "source_name": "ModelScope 魔搭社区活动",
       "source_pack": "competition_pack",
       "category": "企业开发者赛事",
-      "score": 81.37,
+      "score": 83.37,
       "quality_status": "accepted",
       "quality_score": 48.0,
       "actionability_score": 34.0,
