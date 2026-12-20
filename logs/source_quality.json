@@ -483,6 +483,18 @@
     }
   },
   {
+    "source_name": "中国人工智能学会 CAAI",
+    "source_pack": "research_pack",
+    "candidates": 3,
+    "accepted": 0,
+    "demoted": 0,
+    "rejected": 3,
+    "source_id": "caai",
+    "reject_reasons": {
+      "hard_reject_term": 3
+    }
+  },
+  {
     "source_name": "中国自动化大会",
     "source_pack": "research_pack",
     "candidates": 4,

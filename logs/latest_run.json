@@ -1,13 +1,13 @@
 {
-  "id": "20261219042033",
-  "started_at": "2026-12-19T04:20:33+00:00",
-  "finished_at": "2026-12-19T04:22:08+00:00",
+  "id": "20261220040112",
+  "started_at": "2026-12-20T04:01:12+00:00",
+  "finished_at": "2026-12-20T04:02:50+00:00",
   "status": "success",
   "total_sources": 82,
-  "successful_sources": 57,
-  "failed_sources": 25,
-  "total_items": 319,
-  "new_items": 2,
+  "successful_sources": 58,
+  "failed_sources": 24,
+  "total_items": 324,
+  "new_items": 0,
   "emailed_items": 15,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -80,7 +80,7 @@
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7f30356d3e10>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7f5b3e07bc90>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -146,13 +146,6 @@
       "error": "403 Client Error: Forbidden for url: https://devpost.com/hackathons"
     },
     {
-      "source_id": "caai",
-      "source_name": "中国人工智能学会 CAAI",
-      "source_pack": "research_pack",
-      "domain": "research",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-    },
-    {
       "source_id": "acm_conferences",
       "source_name": "ACM Conferences",
       "source_pack": "research_pack",
@@ -208,13 +201,13 @@
       "successful": 24,
       "failed": 14,
       "items": 144,
-      "new_items": 2
+      "new_items": 0
     },
     "research_pack": {
       "total": 30,
-      "successful": 21,
-      "failed": 9,
-      "items": 111,
+      "successful": 22,
+      "failed": 8,
+      "items": 116,
       "new_items": 0
     }
   }
