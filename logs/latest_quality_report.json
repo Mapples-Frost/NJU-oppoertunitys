@@ -1,17 +1,17 @@
 {
-  "total_items": 256,
+  "total_items": 253,
   "accepted": 19,
   "demoted": 0,
-  "rejected": 237,
+  "rejected": 234,
   "reject_reasons": {
     "quality_score_below_threshold": 108,
-    "not_actionable_or_not_relevant": 101,
+    "not_actionable_or_not_relevant": 98,
     "hard_reject_url": 12,
     "hard_reject_term": 7,
     "product_or_marketing_page": 6,
     "generic_listing_page": 3
   },
-  "failed_sources": 24,
+  "failed_sources": 25,
   "source_quality": [
     {
       "source_name": "阿里云开发者",
@@ -242,19 +242,6 @@
       "reject_reasons": {
         "not_actionable_or_not_relevant": 4,
         "quality_score_below_threshold": 1
-      }
-    },
-    {
-      "source_name": "Codeforces Contests",
-      "source_pack": "competition_pack",
-      "candidates": 5,
-      "accepted": 0,
-      "demoted": 0,
-      "rejected": 5,
-      "source_id": "codeforces_contests",
-      "reject_reasons": {
-        "not_actionable_or_not_relevant": 4,
-        "generic_listing_page": 1
       }
     },
     {
@@ -497,6 +484,19 @@
       }
     },
     {
+      "source_name": "AtCoder Contests",
+      "source_pack": "competition_pack",
+      "candidates": 3,
+      "accepted": 0,
+      "demoted": 0,
+      "rejected": 3,
+      "source_id": "atcoder_contests",
+      "reject_reasons": {
+        "not_actionable_or_not_relevant": 2,
+        "generic_listing_page": 1
+      }
+    },
+    {
       "source_name": "中国人工智能学会 CAAI",
       "source_pack": "research_pack",
       "candidates": 3,
@@ -591,18 +591,6 @@
       "source_id": "xiaomi_developer",
       "reject_reasons": {
         "not_actionable_or_not_relevant": 2
-      }
-    },
-    {
-      "source_name": "AtCoder Contests",
-      "source_pack": "competition_pack",
-      "candidates": 1,
-      "accepted": 0,
-      "demoted": 0,
-      "rejected": 1,
-      "source_id": "atcoder_contests",
-      "reject_reasons": {
-        "not_actionable_or_not_relevant": 1
       }
     },
     {
@@ -707,7 +695,7 @@
     },
     {
       "id": "abad7e77328947e9f16d6240c3bf74d1",
-      "title": "魔搭 AI 公开赛2027 进行中 魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。 参赛要求：1–3 人组队。如需组队，请点击【组队】。 不止于使用。来魔搭 AI 公开赛，去贡献，去引领。 黑客松 类型 现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书 奖励 + 241 已有244人参与 2027-01-10 10:00 报名截止 主办方 立即报名",
+      "title": "魔搭 AI 公开赛2027 进行中 魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。 参赛要求：1–3 人组队。如需组队，请点击【组队】。 不止于使用。来魔搭 AI 公开赛，去贡献，去引领。 黑客松 类型 现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书 奖励 + 279 已有282人参与 2027-01-10 10:00 报名截止 主办方 立即报名",
       "url": "https://modelscope.cn/events/455/%E8%B5%9B%E4%BA%8B%E8%AF%A6%E6%83%85",
       "source_id": "modelscope_events",
       "source_name": "ModelScope 魔搭社区活动",
