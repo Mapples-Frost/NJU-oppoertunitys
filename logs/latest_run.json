@@ -1,12 +1,12 @@
 {
-  "id": "20261221043417",
-  "started_at": "2026-12-21T04:34:17+00:00",
-  "finished_at": "2026-12-21T04:35:56+00:00",
+  "id": "20261222055405",
+  "started_at": "2026-12-22T05:54:05+00:00",
+  "finished_at": "2026-12-22T05:55:54+00:00",
   "status": "success",
   "total_sources": 82,
-  "successful_sources": 57,
-  "failed_sources": 25,
-  "total_items": 319,
+  "successful_sources": 56,
+  "failed_sources": 26,
+  "total_items": 308,
   "new_items": 3,
   "emailed_items": 15,
   "email_status": "sent",
@@ -41,6 +41,13 @@
       "error": "no list items matched"
     },
     {
+      "source_id": "ccf",
+      "source_name": "中国计算机学会 CCF",
+      "source_pack": "research_pack",
+      "domain": "research",
+      "error": "403 Client Error: Forbidden for url: https://www.ccf.org.cn/"
+    },
+    {
       "source_id": "cspro",
       "source_name": "CCF CSP / CCSP",
       "source_pack": "competition_pack",
@@ -62,6 +69,13 @@
       "error": "no list items matched"
     },
     {
+      "source_id": "volcengine_developer",
+      "source_name": "火山引擎开发者",
+      "source_pack": "competition_pack",
+      "domain": "enterprise",
+      "error": "HTTPSConnectionPool(host='developer.volcengine.com', port=443): Read timed out. (read timeout=10)"
+    },
+    {
       "source_id": "baidu_aistudio",
       "source_name": "百度 AI Studio 竞赛",
       "source_pack": "competition_pack",
@@ -80,7 +94,7 @@
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7fc0ee8176d0>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7efe21c06bd0>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -108,7 +122,7 @@
       "source_name": "CCF C4",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "404 Client Error: Not Found for url: https://www.ccf.org.cn/ccf/catalog/ccfC4"
+      "error": "403 Client Error: Forbidden for url: https://www.ccf.org.cn/ccf/catalog/ccfC4"
     },
     {
       "source_id": "acm_china",
@@ -130,13 +144,6 @@
       "source_pack": "competition_pack",
       "domain": "competition",
       "error": "503 Server Error: Service Temporarily Unavailable for url: https://eval.ai/challenges"
-    },
-    {
-      "source_id": "codeforces_contests",
-      "source_name": "Codeforces Contests",
-      "source_pack": "competition_pack",
-      "domain": "competition",
-      "error": "403 Client Error: Forbidden for url: https://codeforces.com/contests"
     },
     {
       "source_id": "icpc_global",
@@ -207,15 +214,15 @@
       "total": 38,
       "successful": 23,
       "failed": 15,
-      "items": 139,
-      "new_items": 0
+      "items": 136,
+      "new_items": 2
     },
     "research_pack": {
       "total": 30,
-      "successful": 22,
-      "failed": 8,
-      "items": 116,
-      "new_items": 3
+      "successful": 21,
+      "failed": 9,
+      "items": 108,
+      "new_items": 1
     }
   }
 }
