@@ -1,7 +1,7 @@
 {
-  "id": "20261222055405",
-  "started_at": "2026-12-22T05:54:05+00:00",
-  "finished_at": "2026-12-22T05:55:54+00:00",
+  "id": "20261223051151",
+  "started_at": "2026-12-23T05:11:51+00:00",
+  "finished_at": "2026-12-23T05:13:27+00:00",
   "status": "success",
   "total_sources": 82,
   "successful_sources": 56,
@@ -73,7 +73,7 @@
       "source_name": "火山引擎开发者",
       "source_pack": "competition_pack",
       "domain": "enterprise",
-      "error": "HTTPSConnectionPool(host='developer.volcengine.com', port=443): Read timed out. (read timeout=10)"
+      "error": "no list items matched"
     },
     {
       "source_id": "baidu_aistudio",
@@ -94,7 +94,7 @@
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7efe21c06bd0>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7f674d2e3750>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
