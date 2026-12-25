@@ -1,13 +1,13 @@
 {
-  "id": "20261224051747",
-  "started_at": "2026-12-24T05:17:47+00:00",
-  "finished_at": "2026-12-24T05:19:37+00:00",
+  "id": "20261225050014",
+  "started_at": "2026-12-25T05:00:14+00:00",
+  "finished_at": "2026-12-25T05:02:34+00:00",
   "status": "success",
   "total_sources": 82,
-  "successful_sources": 55,
-  "failed_sources": 27,
-  "total_items": 303,
-  "new_items": 4,
+  "successful_sources": 54,
+  "failed_sources": 28,
+  "total_items": 298,
+  "new_items": 1,
   "emailed_items": 10,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -31,7 +31,7 @@
       "source_name": "DataFountain",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "HTTPConnectionPool(host='www.datafountain.cn', port=80): Max retries exceeded with url: /competitions/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.datafountain.cn', port=80) at 0x7f0168176f90>, 'Connection to www.datafountain.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPConnectionPool(host='www.datafountain.cn', port=80): Max retries exceeded with url: /competitions/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.datafountain.cn', port=80) at 0x7fa528d98290>, 'Connection to www.datafountain.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "kaggle",
@@ -94,7 +94,7 @@
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7f0166c57d90>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7fa5287b8e90>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -115,7 +115,7 @@
       "source_name": "中国图象图形学学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "error": "403 Client Error: Forbidden for url: https://www.csig.org.cn/"
     },
     {
       "source_id": "ccf_c4",
@@ -143,7 +143,7 @@
       "source_name": "EvalAI Challenges",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "503 Server Error: Service Temporarily Unavailable for url: https://eval.ai/challenges"
+      "error": "no list items matched"
     },
     {
       "source_id": "icpc_global",
@@ -160,13 +160,6 @@
       "error": "403 Client Error: Forbidden for url: https://devpost.com/hackathons"
     },
     {
-      "source_id": "caai",
-      "source_name": "中国人工智能学会 CAAI",
-      "source_pack": "research_pack",
-      "domain": "research",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-    },
-    {
       "source_id": "acm_conferences",
       "source_name": "ACM Conferences",
       "source_pack": "research_pack",
@@ -179,6 +172,20 @@
       "source_pack": "research_pack",
       "domain": "research",
       "error": "no list items matched"
+    },
+    {
+      "source_id": "icra",
+      "source_name": "ICRA",
+      "source_pack": "research_pack",
+      "domain": "research",
+      "error": "HTTPSConnectionPool(host='www.ieee-ras.org', port=443): Read timed out. (read timeout=5)"
+    },
+    {
+      "source_id": "iros",
+      "source_name": "IROS",
+      "source_pack": "research_pack",
+      "domain": "research",
+      "error": "HTTPSConnectionPool(host='www.ieee-ras.org', port=443): Read timed out. (read timeout=5)"
     },
     {
       "source_id": "siggraph",
@@ -222,14 +229,14 @@
       "successful": 23,
       "failed": 15,
       "items": 136,
-      "new_items": 2
+      "new_items": 1
     },
     "research_pack": {
       "total": 30,
-      "successful": 20,
-      "failed": 10,
-      "items": 103,
-      "new_items": 2
+      "successful": 19,
+      "failed": 11,
+      "items": 98,
+      "new_items": 0
     }
   }
 }
