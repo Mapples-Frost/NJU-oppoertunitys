@@ -1,13 +1,13 @@
 {
-  "id": "20261226045904",
-  "started_at": "2026-12-26T04:59:04+00:00",
-  "finished_at": "2026-12-26T05:01:03+00:00",
+  "id": "20261227044807",
+  "started_at": "2026-12-27T04:48:07+00:00",
+  "finished_at": "2026-12-27T04:49:55+00:00",
   "status": "success",
   "total_sources": 82,
   "successful_sources": 55,
   "failed_sources": 27,
   "total_items": 303,
-  "new_items": 3,
+  "new_items": 0,
   "emailed_items": 10,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -31,7 +31,7 @@
       "source_name": "DataFountain",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "HTTPConnectionPool(host='www.datafountain.cn', port=80): Max retries exceeded with url: /competitions/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.datafountain.cn', port=80) at 0x7f29b0950e10>, 'Connection to www.datafountain.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPConnectionPool(host='www.datafountain.cn', port=80): Max retries exceeded with url: /competitions/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.datafountain.cn', port=80) at 0x7fa9d8bb9ed0>, 'Connection to www.datafountain.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "kaggle",
@@ -94,7 +94,7 @@
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7f29b0379850>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7fa9d7c468d0>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -222,14 +222,14 @@
       "successful": 23,
       "failed": 15,
       "items": 136,
-      "new_items": 1
+      "new_items": 0
     },
     "research_pack": {
       "total": 30,
       "successful": 20,
       "failed": 10,
       "items": 103,
-      "new_items": 2
+      "new_items": 0
     }
   }
 }
