@@ -1,14 +1,14 @@
 {
-  "total_items": 237,
+  "total_items": 240,
   "accepted": 11,
   "demoted": 0,
-  "rejected": 226,
+  "rejected": 229,
   "reject_reasons": {
-    "quality_score_below_threshold": 107,
-    "not_actionable_or_not_relevant": 92,
+    "quality_score_below_threshold": 108,
+    "not_actionable_or_not_relevant": 97,
     "hard_reject_url": 11,
-    "hard_reject_term": 7,
     "product_or_marketing_page": 6,
+    "hard_reject_term": 4,
     "generic_listing_page": 3
   },
   "failed_sources": 27,
@@ -153,6 +153,18 @@
       "reject_reasons": {
         "not_actionable_or_not_relevant": 6,
         "quality_score_below_threshold": 1
+      }
+    },
+    {
+      "source_name": "中国计算机学会 CCF",
+      "source_pack": "research_pack",
+      "candidates": 6,
+      "accepted": 0,
+      "demoted": 0,
+      "rejected": 6,
+      "source_id": "ccf",
+      "reject_reasons": {
+        "not_actionable_or_not_relevant": 6
       }
     },
     {
@@ -442,7 +454,8 @@
       "rejected": 4,
       "source_id": "mathorcup",
       "reject_reasons": {
-        "not_actionable_or_not_relevant": 4
+        "not_actionable_or_not_relevant": 3,
+        "quality_score_below_threshold": 1
       }
     },
     {
@@ -456,18 +469,6 @@
       "reject_reasons": {
         "not_actionable_or_not_relevant": 2,
         "quality_score_below_threshold": 1
-      }
-    },
-    {
-      "source_name": "中国人工智能学会 CAAI",
-      "source_pack": "research_pack",
-      "candidates": 3,
-      "accepted": 0,
-      "demoted": 0,
-      "rejected": 3,
-      "source_id": "caai",
-      "reject_reasons": {
-        "hard_reject_term": 3
       }
     },
     {
@@ -622,22 +623,6 @@
       "quality_notes": "action:call for papers; action:cfp; strong_action:call for papers; strong_action:cfp; research_cfp; interest:CFP; source_preferred"
     },
     {
-      "id": "12315feb1bcd1a6f3543c179f86314c2",
-      "title": "QwenPaw 开发大赛｜快速报名不组队，一人最多投 6 件 进行中 今天，由 ModelScope × QwenPaw × AgentScope Platform 联合发起的 QwenPaw 开发大赛，正式启动。 应用开发赛 类型 ¥20,000 Token奖池 奖励 2027-01-12 15:59 报名截止 主办方 立即报名",
-      "url": "https://modelscope.cn/events/463/%E6%AF%94%E8%B5%9B%E4%BB%8B%E7%BB%8D",
-      "source_id": "modelscope_events",
-      "source_name": "ModelScope 魔搭社区活动",
-      "source_pack": "competition_pack",
-      "category": "AI / 算法竞赛",
-      "score": 69.52,
-      "quality_status": "accepted",
-      "quality_score": 57.0,
-      "actionability_score": 40.0,
-      "audience_fit_score": 4.0,
-      "reject_reason": "",
-      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; competition_source; interest:AI"
-    },
-    {
       "id": "e4d6ff51271aff3e78e8ea97e9dba85b",
       "title": "2026 年度 EAI-100 正式开放申报！ 进行中 本届评选面向具身智能领域的研究者、开发者和产业团队，寻找这一年开辟研究新方向、推动技术共享、让机器人在真实场景中发挥作用的人与成果。七大榜单将遴选 40 位年度人物与 60 项年度成果。年度人物包括先锋人物和学术新锐，年度成果涵盖开源、算法、硬件、基础设施与落地典范。 线上活动 类型 2027-02-20 15:59 报名截止 主办方 立即报名",
       "url": "https://modelscope.cn/events/467/%E5%85%B3%E4%BA%8E%20EAI-100%20%E8%AF%84%E9%80%89%E4%BB%8B%E7%BB%8D",
@@ -655,7 +640,7 @@
     },
     {
       "id": "abad7e77328947e9f16d6240c3bf74d1",
-      "title": "魔搭 AI 公开赛2027 进行中 魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、PyTRIO、SGLang、Simplex AI、他山科学智能社区、vLLM 等一线开源社区与实验室，推出 8 大方向、27 道真实课题。 你可以独立参赛，也可以组成 2–3 人小队。在两个月里，你将与开源项目维护者和课题负责人一起拆解问题、实现方案、验证结果。作品须可运行、可复现，并在魔搭社区和 GitHub 同步开源、互附链接。 选手报名截至 2027 年 1 月 10 日 18:00（北京时间）。如需寻找队友，可前往「参赛队伍」。 黑客松 类型 现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书 奖励 + 632 已有635人参与 2027-01-10 10:00 报名截止 主办方 立即报名",
+      "title": "魔搭 AI 公开赛2027 进行中 魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、PyTRIO、SGLang、Simplex AI、他山科学智能社区、vLLM 等一线开源社区与实验室，推出 8 大方向、27 道真实课题。 你可以独立参赛，也可以组成 2–3 人小队。在两个月里，你将与开源项目维护者和课题负责人一起拆解问题、实现方案、验证结果。作品须可运行、可复现，并在魔搭社区和 GitHub 同步开源、互附链接。 选手报名截至 2027 年 1 月 10 日 18:00（北京时间）。如需寻找队友，可前往「参赛队伍」。 黑客松 类型 现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书 奖励 + 720 已有723人参与 2027-01-10 10:00 报名截止 主办方 立即报名",
       "url": "https://modelscope.cn/events/455/%E8%B5%9B%E4%BA%8B%E8%AF%A6%E6%83%85",
       "source_id": "modelscope_events",
       "source_name": "ModelScope 魔搭社区活动",
@@ -687,7 +672,7 @@
     },
     {
       "id": "69562234ff1d9dc65cd33ce4a616d9cf",
-      "title": "Build on SGLang 线上黑客松 进行中 Build on SGLang 线上黑客松 黑客松 类型 现金+显卡+AMD开发者云积分+魔搭魔粒 奖励 + 1.6k 已有1.6k人参与 2027-01-04 16:00 报名截止 主办方 立即报名",
+      "title": "Build on SGLang 线上黑客松 进行中 Build on SGLang 线上黑客松 黑客松 类型 现金+显卡+AMD开发者云积分+魔搭魔粒 奖励 + 1.7k 已有1.7k人参与 2027-01-04 16:00 报名截止 主办方 立即报名",
       "url": "https://modelscope.cn/events/451/%E6%AF%94%E8%B5%9B%E7%AE%80%E4%BB%8B",
       "source_id": "modelscope_events",
       "source_name": "ModelScope 魔搭社区活动",
@@ -725,7 +710,23 @@
       "source_name": "ModelScope 魔搭社区活动",
       "source_pack": "competition_pack",
       "category": "大模型 / 开源活动",
-      "score": 72.02,
+      "score": 74.02,
+      "quality_status": "accepted",
+      "quality_score": 51.0,
+      "actionability_score": 34.0,
+      "audience_fit_score": 4.0,
+      "reject_reason": "",
+      "quality_notes": "action:报名; action:截止; strong_action:报名; strong_action:截止; deadline_detected; interest:AI"
+    },
+    {
+      "id": "5fd45b388f41b2f6e9ab6f4fcd9f82cd",
+      "title": "魔搭勋章权益兑换开启！ 进行中 记录你在魔搭社区的每一次成长与贡献， 解锁专属荣誉、实物好礼与工位权益。 勋章奖励申领 类型 线上领取 地点 2027-01-28 15:59 报名截止 主办方 立即报名",
+      "url": "https://modelscope.cn/events/473/%E5%8B%8B%E7%AB%A0%E7%94%B3%E9%A2%86%E4%BB%8B%E7%BB%8D",
+      "source_id": "modelscope_events",
+      "source_name": "ModelScope 魔搭社区活动",
+      "source_pack": "competition_pack",
+      "category": "大模型 / 开源活动",
+      "score": 69.02,
       "quality_status": "accepted",
       "quality_score": 51.0,
       "actionability_score": 34.0,
