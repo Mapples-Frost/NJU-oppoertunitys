@@ -1,13 +1,13 @@
 {
-  "id": "20261230052703",
-  "started_at": "2026-12-30T05:27:03+00:00",
-  "finished_at": "2026-12-30T05:28:59+00:00",
+  "id": "20261231052851",
+  "started_at": "2026-12-31T05:28:51+00:00",
+  "finished_at": "2026-12-31T05:30:47+00:00",
   "status": "success",
   "total_sources": 82,
   "successful_sources": 56,
   "failed_sources": 26,
   "total_items": 311,
-  "new_items": 1,
+  "new_items": 2,
   "emailed_items": 10,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -31,7 +31,7 @@
       "source_name": "DataFountain",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "HTTPConnectionPool(host='www.datafountain.cn', port=80): Max retries exceeded with url: /competitions/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.datafountain.cn', port=80) at 0x7fdda1bac4d0>, 'Connection to www.datafountain.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPConnectionPool(host='www.datafountain.cn', port=80): Max retries exceeded with url: /competitions/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.datafountain.cn', port=80) at 0x7fc096afc090>, 'Connection to www.datafountain.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "kaggle",
@@ -87,7 +87,7 @@
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7fdda1326950>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7fc09629e4d0>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -222,7 +222,7 @@
       "successful": 21,
       "failed": 9,
       "items": 111,
-      "new_items": 0
+      "new_items": 1
     }
   }
 }
