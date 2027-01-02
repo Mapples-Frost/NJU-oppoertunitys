@@ -1,13 +1,13 @@
 {
-  "id": "20270101054935",
-  "started_at": "2027-01-01T05:49:35+00:00",
-  "finished_at": "2027-01-01T05:53:07+00:00",
+  "id": "20270102051629",
+  "started_at": "2027-01-02T05:16:29+00:00",
+  "finished_at": "2027-01-02T05:19:30+00:00",
   "status": "success",
   "total_sources": 82,
-  "successful_sources": 56,
-  "failed_sources": 26,
-  "total_items": 311,
-  "new_items": 2,
+  "successful_sources": 55,
+  "failed_sources": 27,
+  "total_items": 306,
+  "new_items": 1,
   "emailed_items": 10,
   "email_status": "sent",
   "email_skip_reason": "",
@@ -31,7 +31,7 @@
       "source_name": "DataFountain",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "HTTPConnectionPool(host='www.datafountain.cn', port=80): Max retries exceeded with url: /competitions/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.datafountain.cn', port=80) at 0x7fb1079ac3d0>, 'Connection to www.datafountain.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.datafountain.cn', port=443): Read timed out. (read timeout=10)"
     },
     {
       "source_id": "kaggle",
@@ -80,14 +80,14 @@
       "source_name": "启智社区 OpenI",
       "source_pack": "competition_pack",
       "domain": "competition",
-      "error": "HTTPSConnectionPool(host='openi.pcl.ac.cn', port=443): Max retries exceeded with url: /competitions (Caused by ConnectTimeoutError(<HTTPSConnection(host='openi.pcl.ac.cn', port=443) at 0x7fb10714e2d0>, 'Connection to openi.pcl.ac.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='openi.pcl.ac.cn', port=443): Max retries exceeded with url: /competitions (Caused by ConnectTimeoutError(<HTTPSConnection(host='openi.pcl.ac.cn', port=443) at 0x7fcf5b12d390>, 'Connection to openi.pcl.ac.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "caa",
       "source_name": "中国自动化学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7fb10714f610>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
+      "error": "HTTPSConnectionPool(host='www.caa.org.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.caa.org.cn', port=443) at 0x7fcf5b12e9d0>, 'Connection to www.caa.org.cn timed out. (connect timeout=10)'))"
     },
     {
       "source_id": "robocup_china",
@@ -108,7 +108,7 @@
       "source_name": "中国图象图形学学会",
       "source_pack": "research_pack",
       "domain": "research",
-      "error": "403 Client Error: Forbidden for url: https://www.csig.org.cn/"
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "source_id": "ccf_c4",
@@ -151,6 +151,13 @@
       "source_pack": "competition_pack",
       "domain": "competition",
       "error": "403 Client Error: Forbidden for url: https://devpost.com/hackathons"
+    },
+    {
+      "source_id": "caai",
+      "source_name": "中国人工智能学会 CAAI",
+      "source_pack": "research_pack",
+      "domain": "research",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "source_id": "acm_conferences",
@@ -219,10 +226,10 @@
     },
     "research_pack": {
       "total": 30,
-      "successful": 21,
-      "failed": 9,
-      "items": 111,
-      "new_items": 2
+      "successful": 20,
+      "failed": 10,
+      "items": 106,
+      "new_items": 1
     }
   }
 }
